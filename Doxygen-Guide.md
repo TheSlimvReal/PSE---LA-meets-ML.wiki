@@ -1,7 +1,7 @@
 # Doxygen Guide
 
 We use Doxygen to automatically create a documentation for our code. 
-The documentation can be found [https://theslimvreal.github.io/PSE---LA-meets-ML/index.html](here).
+The documentation can be found [here](https://theslimvreal.github.io/PSE---LA-meets-ML/index.html).
 
 If you are not familiar with the Doxygen syntax for Python, this guide will show you some examples.
 
@@ -61,7 +61,7 @@ Private functions that have two leading underscores e.g.`def __private_func()`, 
 
 ### Creating Documentation
 
-* Downlaod and install [http://www.doxygen.nl/download.html](Doxygen)
+* Downlaod and install [Doxygen](http://www.doxygen.nl/download.html)
 * Open the terminal in the git repository folder
 * enter
    >  doxygen Doxyfile
