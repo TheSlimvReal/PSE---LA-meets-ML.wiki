@@ -1,4 +1,3 @@
-# Implementation Guidelines
 **For a productive workflow in our team it is important to follow this guidelines.**
 **If you want to contribute, please follow this rules.**
 
