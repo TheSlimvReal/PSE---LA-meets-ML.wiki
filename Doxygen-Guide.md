@@ -1,5 +1,3 @@
-# Doxygen Guide
-
 We use Doxygen to automatically create a documentation for our code. 
 The documentation can be found [here](https://theslimvreal.github.io/PSE---LA-meets-ML/index.html).
 
