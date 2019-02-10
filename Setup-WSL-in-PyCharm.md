@@ -1,5 +1,3 @@
-# Setup WSL in PyCharm
-
 For some of our modules, it's necessary to run them on linux or macOs. 
 If you still want to work on windows, there is a pretty easy way to set up a linux interpreter in PyCharm.
 This will result in you code running on a ubuntu subsystem on your windows.
