@@ -1,3 +1,5 @@
+## numerical linear algebra meets machine learning
+
 ## The project
 
 This project tries to use a neural network to indicate which solver will be the fastest on a dense matrix.
