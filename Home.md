@@ -1,4 +1,6 @@
-## numerical linear algebra meets machine learning
+# numerical linear algebra meets machine learning
+
+### Goal
 
 This project tries to use a neural network to indicate which solver will be the fastest on a dense matrix.
 It has been built for the practice of software engineering project at the KIT.
