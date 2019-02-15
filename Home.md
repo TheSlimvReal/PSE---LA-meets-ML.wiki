@@ -1,4 +1,4 @@
-# numerical linear algebra meets machine learning
+# Numerical Linear Algebra meets Machine Learning
 
 ### Goal
 
